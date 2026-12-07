@@ -6,6 +6,10 @@ authors:
   - family-names: Saray
     given-names: Umut
     orcid: "https://orcid.org/0000-0003-3339-6876"
+  - family-names: Adem
+    given-names: Kemal
+    orcid: "https://orcid.org/0000-0002-3752-7354"
+    affiliation: "Sivas Cumhuriyet University, Faculty of Engineering, Department of Computer Engineering"
 repository-code: "https://github.com/umutsaray/warrant-index-xai"
 license: MIT
 version: "1.0"
