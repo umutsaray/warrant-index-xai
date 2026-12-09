@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 message: "If you use this software or its derived results, please cite it using the metadata below."
-title: "The Warrant Index: Statistically Certified Survival-XAI Audits"
+title: "A Diagnostic Audit of Feature Attributions in Breast Cancer Survival Models: The Warrant Index"
 type: software
 authors:
   - family-names: Saray
@@ -12,8 +12,8 @@ authors:
     affiliation: "Sivas Cumhuriyet University, Faculty of Engineering, Department of Computer Engineering"
 repository-code: "https://github.com/umutsaray/warrant-index-xai"
 license: MIT
-version: "1.0"
-date-released: "2026-11-08"
+version: "1.2"
+date-released: "2026-12-10"
 keywords:
   - explainable artificial intelligence
   - survival analysis

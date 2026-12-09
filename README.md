@@ -1,6 +1,6 @@
-# Warrant Index for Survival-XAI Audits: Statistical Certification (BH/BY, Tolerance-Conditional; Not Biological or Clinical Validation)
+# A Diagnostic Audit of Feature Attributions in Breast Cancer Survival Models: The Warrant Index
 
-This repository implements the Warrant Index (WI), a non-compensatory audit of feature-level explanation credibility, and the experiments used to evaluate it across CoxPH, random survival forests, and DeepSurv in breast-cancer survival analysis.
+This repository uses the Warrant Index (WI) to audit feature attributions for CoxPH, random survival forests, and DeepSurv in breast cancer survival models. The Bioengineering revision centers the diagnostic audit on the Phase 21 v3 matched-family analysis.
 
 ## Method
 
@@ -17,12 +17,13 @@ The frozen experimental settings are `a=b=0.5`, `u=3`, `eta=0.02`, and `tau=0.8`
 
 ## Analysis tiers
 
-- **v1 official analysis (pre-specified/frozen):** the five-component index uses the absolute tolerances `a=b=0.5`, `u=3`, `eta=0.02`, and `tau=0.8`. This is the official analysis reported in the main results.
+- **v1 official analysis (pre-specified/frozen):** the five-component index uses the absolute tolerances `a=b=0.5`, `u=3`, `eta=0.02`, and `tau=0.8`. This is the original frozen analysis.
 - **v2 exploratory analysis (post hoc, then preregistered before v2 computation):** Phase 17 replaces the absolute tolerances with model-scale-normalized tolerances and adds the sixth exercised-signal component `N`. The frozen v2 definitions and grid are in [`PHASE17_PREREG.md`](PHASE17_PREREG.md); results are in [`PHASE17_V2.md`](PHASE17_V2.md).
 - **Phase 21 v3 diagnostic replication (post hoc, preregistered before v3 computation):** the leakage-controlled screening and matched-family replication is documented under [`phase21_reviewer1/`](phase21_reviewer1/).
+- **Phase 22 baseline comparison:** [PHASE22_REPORT.md](PHASE22_REPORT.md) summarizes the preregistered v3 comparison of WI against magnitude and stability baselines; the accompanying PHASE22 CSV files contain the counts, overlaps, feature lists, rank correlations, and the secondary v1 comparison.
 - **Tolerance profile and synthetic diagnostics (post hoc, then preregistered before computation):** Phase 18 profiles `k`, evaluates the data-generating-process scale, and tests synthetic discrimination. The plan is in [`PHASE18_PREREG.md`](PHASE18_PREREG.md) and the results are in [`PHASE18_KAPANIS.md`](PHASE18_KAPANIS.md). The Phase 19 preregistration and closure report are available in [`PHASE19_PREREG.md`](PHASE19_PREREG.md) and [`PHASE19_KAPANIS.md`](PHASE19_KAPANIS.md), respectively.
 
-The frozen v1 analysis is the official analysis tier. The v2, tolerance-profile, and Phase 21 v3 analyses are post hoc exploratory or diagnostic replication layers and do **not** replace or modify the frozen v1 results.
+The Bioengineering revision uses Phase 21 v3 as its main diagnostic analysis. The frozen v1 results, v2 exploratory results, and tolerance-profile diagnostics are retained.
 
 ## Key findings and limitations
 
